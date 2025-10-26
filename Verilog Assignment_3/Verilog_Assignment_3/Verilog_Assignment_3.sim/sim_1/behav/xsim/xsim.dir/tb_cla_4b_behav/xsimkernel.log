@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_cla_4b_behav/xsimk -simmode gui -wdb tb_cla_4b_behav.wdb -simrunnum 0 -socket 47469
+Design successfully loaded
+Design Loading Memory Usage: 176568 KB (Peak: 176624 KB)
+Design Loading CPU Usage: 620 ms
+Simulation completed
+Simulation Memory Usage: 258304 KB (Peak: 315836 KB)
+Simulation CPU Usage: 630 ms

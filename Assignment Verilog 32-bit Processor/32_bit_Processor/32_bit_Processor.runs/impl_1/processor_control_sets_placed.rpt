@@ -1,0 +1,100 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
+| Date         : Tue Oct 21 14:42:39 2025
+| Host         : pogchamp running 64-bit Arch Linux
+| Command      : report_control_sets -verbose -file processor_control_sets_placed.rpt
+| Design       : processor
+| Device       : xc7a100t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    22 |
+|    Minimum number of control sets                        |    22 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    29 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    22 |
+| >= 0 to < 4        |     3 |
+| >= 4 to < 6        |     2 |
+| >= 6 to < 8        |     1 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    16 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              14 |            7 |
+| No           | No                    | Yes                    |               5 |            1 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             512 |          192 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+----------------------+------------------+------------------+----------------+--------------+
+|     Clock Signal     |     Enable Signal    | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------+----------------------+------------------+------------------+----------------+--------------+
+|  reg_wrt_reg_i_1_n_0 |                      |                  |                1 |              1 |         1.00 |
+|  reg_dst__0          |                      |                  |                1 |              1 |         1.00 |
+|  we__0               |                      |                  |                1 |              2 |         2.00 |
+|  clk_IBUF_BUFG       |                      | rst_IBUF         |                1 |              5 |         5.00 |
+|  next_state          |                      |                  |                2 |              5 |         2.50 |
+|  clk_IBUF_BUFG       |                      |                  |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG       | reg_bank/reg5/d_o5   | rst_IBUF         |               12 |             32 |         2.67 |
+|  clk_IBUF_BUFG       | reg_bank/reg8/d_o8   | rst_IBUF         |               17 |             32 |         1.88 |
+|  clk_IBUF_BUFG       | reg_bank/reg9/d_o9   | rst_IBUF         |               23 |             32 |         1.39 |
+|  clk_IBUF_BUFG       | reg_bank/reg10/d_o10 | rst_IBUF         |               13 |             32 |         2.46 |
+|  clk_IBUF_BUFG       | reg_bank/reg7/d_o7   | rst_IBUF         |               19 |             32 |         1.68 |
+|  clk_IBUF_BUFG       | reg_bank/reg6/d_o6   | rst_IBUF         |               12 |             32 |         2.67 |
+|  clk_IBUF_BUFG       | reg_bank/reg1/d_o1   | rst_IBUF         |               12 |             32 |         2.67 |
+|  clk_IBUF_BUFG       | reg_bank/reg13/d_o13 | rst_IBUF         |               14 |             32 |         2.29 |
+|  clk_IBUF_BUFG       | reg_bank/reg0/d_o0   | rst_IBUF         |               10 |             32 |         3.20 |
+|  clk_IBUF_BUFG       | reg_bank/reg4/d_o4   | rst_IBUF         |                8 |             32 |         4.00 |
+|  clk_IBUF_BUFG       | reg_bank/reg2/d_o2   | rst_IBUF         |                7 |             32 |         4.57 |
+|  clk_IBUF_BUFG       | reg_bank/reg15/d_o15 | rst_IBUF         |                9 |             32 |         3.56 |
+|  clk_IBUF_BUFG       | reg_bank/reg3/d_o3   | rst_IBUF         |                9 |             32 |         3.56 |
+|  clk_IBUF_BUFG       | reg_bank/reg11/d_o11 | rst_IBUF         |               12 |             32 |         2.67 |
+|  clk_IBUF_BUFG       | reg_bank/reg12/d_o12 | rst_IBUF         |                7 |             32 |         4.57 |
+|  clk_IBUF_BUFG       | reg_bank/reg14/d_o14 | rst_IBUF         |                8 |             32 |         4.00 |
++----------------------+----------------------+------------------+------------------+----------------+--------------+
+
+

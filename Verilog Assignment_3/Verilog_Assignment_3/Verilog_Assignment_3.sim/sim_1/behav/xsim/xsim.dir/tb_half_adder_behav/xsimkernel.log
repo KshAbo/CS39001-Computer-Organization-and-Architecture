@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_half_adder_behav/xsimk -simmode gui -wdb tb_half_adder_behav.wdb -simrunnum 0 -socket 41617
+Design successfully loaded
+Design Loading Memory Usage: 176552 KB (Peak: 176608 KB)
+Design Loading CPU Usage: 610 ms
+Simulation completed
+Simulation Memory Usage: 258288 KB (Peak: 315820 KB)
+Simulation CPU Usage: 610 ms

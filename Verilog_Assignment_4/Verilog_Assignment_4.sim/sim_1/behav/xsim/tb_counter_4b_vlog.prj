@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../opt/Xilinx/2025.1/data/rsb/busdef" \
+"../../../../Verilog_Assignment_4.srcs/sources_1/new/addsub_4b.v" \
+"../../../../Verilog_Assignment_4.srcs/sources_1/new/clk_divider.v" \
+"../../../../Verilog_Assignment_4.srcs/sources_1/new/counter_4b.v" \
+"../../../../../Assgn_Verilog_2_Grp_27/d_flipflop.v" \
+"../../../../../Assignment_3/Verilog_Assignment_3/Verilog_Assignment_3.srcs/sources_1/new/full_adder.v" \
+"../../../../../Assignment_3/Verilog_Assignment_3/Verilog_Assignment_3.srcs/sources_1/new/half_adder.v" \
+"../../../../Verilog_Assignment_4.srcs/sim_1/new/tb_counter_4b.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

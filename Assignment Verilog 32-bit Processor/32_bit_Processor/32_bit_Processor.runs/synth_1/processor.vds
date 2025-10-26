@@ -1,0 +1,482 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Oct 21 14:41:44 2025
+# Process ID         : 53336
+# Current directory  : /home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1
+# Command line       : vivado -log processor.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source processor.tcl
+# Log file           : /home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/processor.vds
+# Journal file       : /home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/vivado.jou
+# Running On         : pogchamp
+# Platform           : Arch
+# Operating System   : Arch Linux
+# Processor Detail   : AMD Ryzen 9 7845HX with Radeon Graphics
+# CPU Frequency      : 5235.915 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 24
+# Host memory        : 15919 MB
+# Swap memory        : 34359 MB
+# Total Virtual      : 50279 MB
+# Available Virtual  : 41353 MB
+#-----------------------------------------------------------
+source processor.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental {/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/utils_1/imports/synth_1/processor.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/utils_1/imports/synth_1/processor.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top processor -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 53395
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2110.332 ; gain = 441.797 ; free physical = 513 ; free virtual = 38288
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'sum', assumed default net type 'wire' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/ham_32b.v:13]
+CRITICAL WARNING: [Synth 8-9339] data object 'result' is already declared [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:98]
+INFO: [Synth 8-6826] previous declaration of 'result' is from here [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:94]
+CRITICAL WARNING: [Synth 8-11152] second declaration of 'result' is ignored [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:98]
+INFO: [Synth 8-6157] synthesizing module 'processor' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mux_2x4' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_2x4.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mux_2x4' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_2x4.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_bank' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_bank.v:3]
+INFO: [Synth 8-6157] synthesizing module 'decoder_4b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/decoder_4b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'decoder_4b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/decoder_4b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized0' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized0' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized1' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized1' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized2' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized2' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized3' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized3' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized4' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized4' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized5' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized5' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized6' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized6' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized7' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized7' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized8' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized8' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized9' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized9' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized10' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized10' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized11' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized11' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized12' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized12' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized13' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 14 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized13' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'register_32b__parameterized14' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+	Parameter INIT_VALUE bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register_32b__parameterized14' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mux_16x32' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_16x32.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mux_16x32' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_16x32.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'register_bank' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/register_bank.v:3]
+INFO: [Synth 8-6157] synthesizing module 'mux_2x32' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_2x32.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mux_2x32' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_2x32.v:3]
+INFO: [Synth 8-6157] synthesizing module 'alu' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/alu.v:7]
+INFO: [Synth 8-6157] synthesizing module 'adder_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/adder_32b.v:2]
+INFO: [Synth 8-6157] synthesizing module 'rcas_8b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/rcas_8b.v:2]
+INFO: [Synth 8-6157] synthesizing module 'full_adder' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/full_adder.v:5]
+INFO: [Synth 8-6157] synthesizing module 'half_adder' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/half_adder.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'half_adder' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/half_adder.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'full_adder' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/full_adder.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'rcas_8b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/rcas_8b.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'adder_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/adder_32b.v:2]
+INFO: [Synth 8-6157] synthesizing module 'sl_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/sl_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'sl_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/sl_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'srl_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/srl_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'srl_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/srl_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'sra_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/sra_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'sra_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/sra_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'inc_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/inc_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'inc_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/inc_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'dec_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/dec_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'dec_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/dec_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'slt_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/slt_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'slt_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/slt_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'sgt_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/sgt_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'sgt_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/sgt_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'lui_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/lui_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'lui_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/lui_32b.v:3]
+INFO: [Synth 8-6157] synthesizing module 'ham_32b' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/ham_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'ham_32b' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/ham_32b.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/alu.v:7]
+INFO: [Synth 8-6157] synthesizing module 'data_cache' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/data_cache.v:11]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/.Xil/Vivado-53336-pogchamp/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/.Xil/Vivado-53336-pogchamp/realtime/blk_mem_gen_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'rsta_busy' of module 'blk_mem_gen_0' is unconnected for instance 'cache' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/data_cache.v:12]
+WARNING: [Synth 8-7023] instance 'cache' of module 'blk_mem_gen_0' has 8 connections declared, but only 7 given [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/data_cache.v:12]
+INFO: [Synth 8-6155] done synthesizing module 'data_cache' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/data_cache.v:11]
+INFO: [Synth 8-6157] synthesizing module 'mux_4x32' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_4x32.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'mux_4x32' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/mux_4x32.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'processor' (0#1) [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:3]
+WARNING: [Synth 8-3848] Net rd in module/entity processor does not have driver. [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:72]
+WARNING: [Synth 8-7129] Port a[31] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[30] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[29] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[28] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[27] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[26] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[25] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[24] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[23] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[22] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[21] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[20] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[19] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[18] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[17] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a[16] in module lui_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[31] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[30] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[29] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[28] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[27] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[26] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[25] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[24] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[23] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[22] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[21] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[20] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[19] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[18] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[17] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[16] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[15] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[14] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[13] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[12] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[11] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[10] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[9] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[8] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[7] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[6] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[5] in module sra_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[31] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[30] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[29] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[28] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[27] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[26] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[25] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[24] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[23] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[22] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[21] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[20] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[19] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[18] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[17] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[16] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[15] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[14] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[13] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[12] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[11] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[10] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[9] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[8] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[7] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[6] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[5] in module srl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[31] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[30] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[29] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[28] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[27] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[26] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[25] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[24] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[23] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[22] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[21] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[20] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[19] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[18] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[17] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[16] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[15] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[14] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[13] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[12] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[11] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[10] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[9] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[8] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[7] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[6] in module sl_32b is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b[5] in module sl_32b is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2189.270 ; gain = 520.734 ; free physical = 436 ; free virtual = 38212
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2207.082 ; gain = 538.547 ; free physical = 428 ; free virtual = 38204
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2207.082 ; gain = 538.547 ; free physical = 428 ; free virtual = 38204
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2207.082 ; gain = 0.000 ; free physical = 428 ; free virtual = 38204
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'd_cache/cache'
+Finished Parsing XDC File [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'd_cache/cache'
+Parsing XDC File [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/constrs_1/new/pin.xdc]
+WARNING: [Vivado 12-507] No nets matched 'exe_IBUF'. [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/constrs_1/new/pin.xdc:3]
+Finished Parsing XDC File [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/constrs_1/new/pin.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/constrs_1/new/pin.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/processor_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/constrs_1/new/pin.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/processor_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/processor_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2342.820 ; gain = 0.000 ; free physical = 368 ; free virtual = 38144
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2342.855 ; gain = 0.000 ; free physical = 368 ; free virtual = 38144
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'd_cache/cache' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2342.855 ; gain = 674.320 ; free physical = 376 ; free virtual = 38152
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2350.824 ; gain = 682.289 ; free physical = 376 ; free virtual = 38152
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2350.824 ; gain = 682.289 ; free physical = 376 ; free virtual = 38152
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'processor'
+WARNING: [Synth 8-327] inferring latch for variable 'reg_in_src_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:129]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_next_state_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:156]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_next_state_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:156]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                            00001 |                             0000
+                    LOAD |                            00010 |                             0001
+              LOAD_FINAL |                            00100 |                             0010
+                   STORE |                            01000 |                             0011
+             STORE_FINAL |                            10000 |                             0100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'processor'
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_next_state_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:156]
+WARNING: [Synth 8-327] inferring latch for variable 'en_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:127]
+WARNING: [Synth 8-327] inferring latch for variable 'we_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:127]
+WARNING: [Synth 8-327] inferring latch for variable 'alu_func_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:123]
+WARNING: [Synth 8-327] inferring latch for variable 'reg_wrt_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:118]
+WARNING: [Synth 8-327] inferring latch for variable 'alu_src_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:121]
+WARNING: [Synth 8-327] inferring latch for variable 'reg_dst_reg' [/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.srcs/sources_1/new/processor.v:114]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2350.824 ; gain = 682.289 ; free physical = 366 ; free virtual = 38143
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 2     
+	  32 Input    1 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 96    
++---Registers : 
+	               32 Bit    Registers := 16    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 6     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 1     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 1     
+	   5 Input    4 Bit        Muxes := 1     
+	   5 Input    1 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3332] Sequential element (alu_func_reg[1]) is unused and will be removed from module processor.
+WARNING: [Synth 8-3332] Sequential element (reg_in_src_reg[1]) is unused and will be removed from module processor.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2350.824 ; gain = 682.289 ; free physical = 378 ; free virtual = 38160
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2378.824 ; gain = 710.289 ; free physical = 317 ; free virtual = 38099
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2379.824 ; gain = 711.289 ; free physical = 324 ; free virtual = 38106
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2397.848 ; gain = 729.312 ; free physical = 312 ; free virtual = 38093
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 156 ; free virtual = 37938
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 156 ; free virtual = 37938
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 158 ; free virtual = 37940
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 158 ; free virtual = 37940
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 158 ; free virtual = 37940
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 158 ; free virtual = 37940
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_0 |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |blk_mem_gen |     1|
+|2     |BUFG        |     1|
+|3     |LUT2        |    16|
+|4     |LUT3        |    52|
+|5     |LUT4        |     7|
+|6     |LUT5        |    44|
+|7     |LUT6        |   265|
+|8     |MUXF7       |   124|
+|9     |MUXF8       |    61|
+|10    |FDCE        |   484|
+|11    |FDPE        |    33|
+|12    |LD          |     9|
+|13    |IBUF        |    19|
+|14    |OBUF        |    16|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.660 ; gain = 895.125 ; free physical = 158 ; free virtual = 37940
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 13 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:17 . Memory (MB): peak = 2563.660 ; gain = 759.352 ; free physical = 228 ; free virtual = 37959
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2563.668 ; gain = 895.125 ; free physical = 237 ; free virtual = 37959
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2563.668 ; gain = 0.000 ; free physical = 453 ; free virtual = 38119
+INFO: [Netlist 29-17] Analyzing 194 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2619.688 ; gain = 0.000 ; free physical = 450 ; free virtual = 38117
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 9 instances were transformed.
+  LD => LDCE: 9 instances
+
+Synth Design complete | Checksum: 5c991939
+INFO: [Common 17-83] Releasing license: Synthesis
+103 Infos, 116 Warnings, 2 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2643.699 ; gain = 0.000 ; free physical = 441 ; free virtual = 38107
+INFO: [Common 17-1381] The checkpoint '/home/Abo/Projects/Vivado/Assignment Verilog 32-bit Processor/32_bit_Processor/32_bit_Processor.runs/synth_1/processor.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file processor_utilization_synth.rpt -pb processor_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Oct 21 14:42:07 2025...

@@ -1,0 +1,7 @@
+Running: xsim.dir/adder_subtractor_8b_behav/xsimk -simmode gui -wdb adder_subtractor_8b_behav.wdb -simrunnum 0 -socket 45599
+Design successfully loaded
+Design Loading Memory Usage: 176576 KB (Peak: 176632 KB)
+Design Loading CPU Usage: 610 ms
+Simulation completed
+Simulation Memory Usage: 258312 KB (Peak: 315844 KB)
+Simulation CPU Usage: 610 ms

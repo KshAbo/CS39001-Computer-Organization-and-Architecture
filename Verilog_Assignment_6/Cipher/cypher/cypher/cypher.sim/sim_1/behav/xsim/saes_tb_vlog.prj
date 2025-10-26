@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../cypher.gen/sources_1/ip/sbox_bram_1/sim/sbox_bram.v" \
+"../../../../../src/key_expansion.v" \
+"../../../../../src/mix_columns.v" \
+"../../../../../src/mult4_combinational.v" \
+"../../../../../src/saes_top.v" \
+"../../../../../src/sbox.v" \
+"../../../../../src/shift_rows.v" \
+"../../../../../src/saes_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

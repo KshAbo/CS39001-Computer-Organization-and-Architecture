@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_saes_cypher_behav/xsimk -simmode gui -wdb tb_saes_cypher_behav.wdb -simrunnum 0 -socket 49077
+Design successfully loaded
+Design Loading Memory Usage: 177276 KB (Peak: 177284 KB)
+Design Loading CPU Usage: 620 ms
+Simulation completed
+Simulation Memory Usage: 272304 KB (Peak: 316544 KB)
+Simulation CPU Usage: 630 ms

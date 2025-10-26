@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1756295583">
+  <File Type="ROUTE-PWR" Name="saes_top_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="saes_top.tcl"/>
+  <File Type="BITSTR-MMI" Name="saes_top.mmi"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="saes_top_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="saes_top_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="saes_top_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="saes_top_reports.tcl"/>
+  <File Type="OPT-TIMING" Name="saes_top_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="saes_top_opt.dcp"/>
+  <File Type="OPT-DRC" Name="saes_top_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="saes_top.hwdef"/>
+  <File Type="PWROPT-DCP" Name="saes_top_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="saes_top_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="saes_top_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="saes_top_placed.dcp"/>
+  <File Type="PLACE-IO" Name="saes_top_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="saes_top_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="saes_top_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="saes_top_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="saes_top_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="saes_top_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="saes_top_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="saes_top.bin"/>
+  <File Type="PLACE-TIMING" Name="saes_top_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="saes_top_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="saes_top.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="saes_top_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="saes_top_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="saes_top_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="saes_top.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="saes_top_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="saes_top_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="saes_top_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="saes_top_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="saes_top_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="saes_top_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="saes_top_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="saes_top_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="saes_top_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="saes_top_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="saes_top_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="saes_top_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="saes_top_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="saes_top_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="saes_top_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="saes_top_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="saes_top_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="saes_top_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="saes_top_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="saes_top_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="saes_top_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="saes_top_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="saes_top_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="saes_top_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="saes_top_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="saes_top_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="saes_top_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="saes_top.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="saes_top_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="saes_top_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="saes_top.nky"/>
+  <File Type="BITSTR-BMM" Name="saes_top_bd.bmm"/>
+  <File Type="PDI-FILE" Name="saes_top.pdi"/>
+  <File Type="RCFI_FILE" Name="saes_top.rcfi"/>
+  <File Type="CFI_FILE" Name="saes_top.cfi"/>
+  <File Type="RNPI_FILE" Name="saes_top.rnpi"/>
+  <File Type="NPI_FILE" Name="saes_top.npi"/>
+  <File Type="RBD_FILE" Name="saes_top.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="saes_top.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="saes_top.sysdef"/>
+  <File Type="BG-BGN" Name="saes_top.bgn"/>
+  <File Type="BG-DRC" Name="saes_top.drc"/>
+  <File Type="RDI-RDI" Name="saes_top.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="saes_top_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="saes_top_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../src/key_expansion.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/mix_columns.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/mult4_combinational.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/sbox.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/shift_rows.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/saes_top.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/saes_top_debug.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/sbox_comb.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/mix_columns_simple.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/add_round_key.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/controller_bram.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/controller.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../mem/mult4.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../mem/rcon.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../mem/sbox.coe">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../src/saes_top_corrected.v">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="saes_top"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../constraints/pins.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <File Path="$PSRCDIR/utils_1/imports/synth_1/saes_top.dcp">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedInSteps" Val="synth_1"/>
+        <Attr Name="AutoDcp" Val="1"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="sbox_bram"/>
+</GenRun>

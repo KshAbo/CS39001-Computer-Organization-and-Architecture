@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_rcas_8b_behav/xsimk -simmode gui -wdb tb_rcas_8b_behav.wdb -simrunnum 0 -socket 32937
+Design successfully loaded
+Design Loading Memory Usage: 176580 KB (Peak: 176636 KB)
+Design Loading CPU Usage: 640 ms

@@ -1,0 +1,2 @@
+sbox_bram.v,verilog,xil_defaultlib,../../../../cypher.gen/sources_1/ip/sbox_bram_1/sim/sbox_bram.v,
+glbl.v,Verilog,xil_defaultlib,glbl.v

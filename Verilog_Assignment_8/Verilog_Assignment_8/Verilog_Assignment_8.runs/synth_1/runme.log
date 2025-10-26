@@ -1,0 +1,284 @@
+
+*** Running vivado
+    with args -log booth_8b.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source booth_8b.tcl
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Wed May 21 22:58:25 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Mon Sep 15 17:45:47 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source booth_8b.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental {/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/utils_1/imports/synth_1/booth_8b.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from /home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/utils_1/imports/synth_1/booth_8b.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top booth_8b -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 44534
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2105.277 ; gain = 439.742 ; free physical = 3239 ; free virtual = 40263
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'out_A', assumed default net type 'wire' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:26]
+INFO: [Synth 8-11241] undeclared symbol 'out_M', assumed default net type 'wire' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:26]
+WARNING: [Synth 8-8895] 'out_A' is already implicitly declared on line 26 [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:30]
+WARNING: [Synth 8-8895] 'out_M' is already implicitly declared on line 26 [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:30]
+WARNING: [Synth 8-6901] identifier 'out_A' is used before its declaration [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:19]
+WARNING: [Synth 8-6901] identifier 'out_Q' is used before its declaration [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:19]
+INFO: [Synth 8-6157] synthesizing module 'booth_8b' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:6]
+INFO: [Synth 8-6157] synthesizing module 'adder_subtractor_8b' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/adder_subtractor_8b.v:6]
+INFO: [Synth 8-6157] synthesizing module 'full_adder' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/full_adder.v:5]
+INFO: [Synth 8-6157] synthesizing module 'half_adder' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/half_adder.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'half_adder' (0#1) [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/half_adder.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'full_adder' (0#1) [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/full_adder.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'adder_subtractor_8b' (0#1) [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/adder_subtractor_8b.v:6]
+INFO: [Synth 8-6157] synthesizing module 'shft_reg_8b' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/shft_reg_8b.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'shft_reg_8b' (0#1) [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/shft_reg_8b.v:6]
+INFO: [Synth 8-155] case statement is not full and has no default [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:107]
+INFO: [Synth 8-6155] done synthesizing module 'booth_8b' (0#1) [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:6]
+WARNING: [Synth 8-3848] Net en_M in module/entity booth_8b does not have driver. [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:29]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2178.246 ; gain = 512.711 ; free physical = 3138 ; free virtual = 40164
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2193.090 ; gain = 527.555 ; free physical = 3130 ; free virtual = 40155
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2193.090 ; gain = 527.555 ; free physical = 3130 ; free virtual = 40155
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2193.090 ; gain = 0.000 ; free physical = 3130 ; free virtual = 40155
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/constrs_1/new/pin.xdc]
+Finished Parsing XDC File [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/constrs_1/new/pin.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/constrs_1/new/pin.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/booth_8b_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/booth_8b_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2312.859 ; gain = 0.000 ; free physical = 3079 ; free virtual = 40104
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+sh: line 1: /home/Abo/Projects/Vivado/Verilog: Is a directory
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2312.895 ; gain = 0.000 ; free physical = 3080 ; free virtual = 40105
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2312.895 ; gain = 647.359 ; free physical = 3139 ; free virtual = 40164
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2320.863 ; gain = 655.328 ; free physical = 3139 ; free virtual = 40164
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2320.863 ; gain = 655.328 ; free physical = 3139 ; free virtual = 40164
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'booth_8b'
+WARNING: [Synth 8-327] inferring latch for variable 'en_Q_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:36]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_sequential_next_state_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:68]
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_next_state_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:68]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_INIT |                         00000001 |                              000
+                 S_BEGIN |                         00000010 |                              001
+              S_SUBTRACT |                         00000100 |                              011
+               S_SHIFT_A |                         00001000 |                              100
+               S_SHIFT_Q |                         00010000 |                              101
+             S_STEP_DONE |                         00100000 |                              110
+                  S_DONE |                         01000000 |                              111
+                   S_ADD |                         10000000 |                              010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'one-hot' in module 'booth_8b'
+WARNING: [Synth 8-327] inferring latch for variable 'FSM_onehot_next_state_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:68]
+WARNING: [Synth 8-327] inferring latch for variable 'en_load_Q_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:36]
+WARNING: [Synth 8-327] inferring latch for variable 'load_Q_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:36]
+WARNING: [Synth 8-327] inferring latch for variable 'en_A_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:35]
+WARNING: [Synth 8-327] inferring latch for variable 'en_load_A_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:35]
+WARNING: [Synth 8-327] inferring latch for variable 'load_A_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:35]
+WARNING: [Synth 8-327] inferring latch for variable 'add_sub_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:26]
+WARNING: [Synth 8-327] inferring latch for variable 'load_M_reg' [/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.srcs/sources_1/new/booth_8b.v:37]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2320.863 ; gain = 655.328 ; free physical = 3135 ; free virtual = 40161
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    4 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 24    
++---Registers : 
+	                8 Bit    Registers := 3     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 15    
+	   8 Input    8 Bit        Muxes := 2     
+	   8 Input    3 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 10    
+	   3 Input    1 Bit        Muxes := 1     
+	   8 Input    1 Bit        Muxes := 9     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2320.863 ; gain = 655.328 ; free physical = 3120 ; free virtual = 40151
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2356.863 ; gain = 691.328 ; free physical = 3052 ; free virtual = 40083
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2377.895 ; gain = 712.359 ; free physical = 3024 ; free virtual = 40055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2377.895 ; gain = 712.359 ; free physical = 3024 ; free virtual = 40055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |BUFG |     1|
+|2     |LUT1 |     1|
+|3     |LUT2 |    11|
+|4     |LUT3 |    37|
+|5     |LUT4 |     5|
+|6     |LUT5 |     3|
+|7     |LUT6 |    11|
+|8     |FDCE |    37|
+|9     |FDPE |     1|
+|10    |LD   |    37|
+|11    |IBUF |    18|
+|12    |OBUF |    16|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.707 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 12 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2552.707 ; gain = 767.367 ; free physical = 2876 ; free virtual = 39906
+Synthesis Optimization Complete : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2552.715 ; gain = 887.172 ; free physical = 2876 ; free virtual = 39906
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2552.715 ; gain = 0.000 ; free physical = 2991 ; free virtual = 40021
+INFO: [Netlist 29-17] Analyzing 37 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2608.734 ; gain = 0.000 ; free physical = 3029 ; free virtual = 40059
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 37 instances were transformed.
+  LD => LDCE: 37 instances
+
+sh: line 1: /home/Abo/Projects/Vivado/Verilog: Is a directory
+Synth Design complete | Checksum: b8b01441
+INFO: [Common 17-83] Releasing license: Synthesis
+36 Infos, 17 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.770 ; gain = 1094.289 ; free physical = 3029 ; free virtual = 40059
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1930.261; main = 1872.737; forked = 339.646
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3343.273; main = 2608.738; forked = 957.375
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2632.746 ; gain = 0.000 ; free physical = 3029 ; free virtual = 40059
+INFO: [Common 17-1381] The checkpoint '/home/Abo/Projects/Vivado/Verilog Assignment 8/Verilog_Assignment_8/Verilog_Assignment_8.runs/synth_1/booth_8b.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file booth_8b_utilization_synth.rpt -pb booth_8b_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Sep 15 17:46:04 2025...

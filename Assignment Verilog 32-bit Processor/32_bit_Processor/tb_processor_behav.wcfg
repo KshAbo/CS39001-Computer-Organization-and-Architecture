@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_processor_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_processor" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="88.850 ns"></ZoomStartTime>
+      <ZoomEndTime time="178.051 ns"></ZoomEndTime>
+      <Cursor1Time time="120.100 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="233"></NameColumnWidth>
+      <ValueColumnWidth column_width="117"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="47" />
+   <wvobject type="logic" fp_name="/tb_processor/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/rst">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/sw">
+      <obj_property name="ElementShortName">sw</obj_property>
+      <obj_property name="ObjectShortName">sw</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/led">
+      <obj_property name="ElementShortName">led[15:0]</obj_property>
+      <obj_property name="ObjectShortName">led[15:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/current_state">
+      <obj_property name="ElementShortName">current_state[1:0]</obj_property>
+      <obj_property name="ObjectShortName">current_state[1:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/nxt_addr/PC">
+      <obj_property name="ElementShortName">PC[31:0]</obj_property>
+      <obj_property name="ObjectShortName">PC[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/out_pc">
+      <obj_property name="ElementShortName">out_pc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">out_pc[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/out_instr">
+      <obj_property name="ElementShortName">out_instr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">out_instr[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/op">
+      <obj_property name="ElementShortName">op[5:0]</obj_property>
+      <obj_property name="ObjectShortName">op[5:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/fn">
+      <obj_property name="ElementShortName">fn[5:0]</obj_property>
+      <obj_property name="ObjectShortName">fn[5:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/ctrl_pc_wrt">
+      <obj_property name="ElementShortName">ctrl_pc_wrt</obj_property>
+      <obj_property name="ObjectShortName">ctrl_pc_wrt</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/ctrl_next_addr">
+      <obj_property name="ElementShortName">ctrl_next_addr[2:0]</obj_property>
+      <obj_property name="ObjectShortName">ctrl_next_addr[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/ctrl_reg_dst">
+      <obj_property name="ElementShortName">ctrl_reg_dst</obj_property>
+      <obj_property name="ObjectShortName">ctrl_reg_dst</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/ctrl_reg_wrt">
+      <obj_property name="ElementShortName">ctrl_reg_wrt</obj_property>
+      <obj_property name="ObjectShortName">ctrl_reg_wrt</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/ctrl_alu_src">
+      <obj_property name="ElementShortName">ctrl_alu_src</obj_property>
+      <obj_property name="ObjectShortName">ctrl_alu_src</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/ctrl_alu_func">
+      <obj_property name="ElementShortName">ctrl_alu_func[5:0]</obj_property>
+      <obj_property name="ObjectShortName">ctrl_alu_func[5:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/ctrl_c_move">
+      <obj_property name="ElementShortName">ctrl_c_move</obj_property>
+      <obj_property name="ObjectShortName">ctrl_c_move</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/ctrl_read">
+      <obj_property name="ElementShortName">ctrl_read</obj_property>
+      <obj_property name="ObjectShortName">ctrl_read</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/ctrl_write">
+      <obj_property name="ElementShortName">ctrl_write[3:0]</obj_property>
+      <obj_property name="ObjectShortName">ctrl_write[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/ctrl_reg_in_src">
+      <obj_property name="ElementShortName">ctrl_reg_in_src[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ctrl_reg_in_src[1:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/alu/op">
+      <obj_property name="ElementShortName">op[5:0]</obj_property>
+      <obj_property name="ObjectShortName">op[5:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/alu/a">
+      <obj_property name="ElementShortName">a[31:0]</obj_property>
+      <obj_property name="ObjectShortName">a[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/alu/b">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/alu/out">
+      <obj_property name="ElementShortName">out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_processor/uut/reg_bank/reg_wrt">
+      <obj_property name="ElementShortName">reg_wrt</obj_property>
+      <obj_property name="ObjectShortName">reg_wrt</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/wrt_reg">
+      <obj_property name="ElementShortName">wrt_reg[3:0]</obj_property>
+      <obj_property name="ObjectShortName">wrt_reg[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/wrt_data">
+      <obj_property name="ElementShortName">wrt_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">wrt_data[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/d_cache/we">
+      <obj_property name="ElementShortName">we[3:0]</obj_property>
+      <obj_property name="ObjectShortName">we[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/d_cache/addr">
+      <obj_property name="ElementShortName">addr[31:0]</obj_property>
+      <obj_property name="ObjectShortName">addr[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/d_cache/din">
+      <obj_property name="ElementShortName">din[31:0]</obj_property>
+      <obj_property name="ObjectShortName">din[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/d_cache/dout">
+      <obj_property name="ElementShortName">dout[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dout[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg0_out">
+      <obj_property name="ElementShortName">reg0_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg0_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg1_out">
+      <obj_property name="ElementShortName">reg1_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg1_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg2_out">
+      <obj_property name="ElementShortName">reg2_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg2_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg3_out">
+      <obj_property name="ElementShortName">reg3_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg3_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg4_out">
+      <obj_property name="ElementShortName">reg4_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg4_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg5_out">
+      <obj_property name="ElementShortName">reg5_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg5_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg6_out">
+      <obj_property name="ElementShortName">reg6_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg6_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg7_out">
+      <obj_property name="ElementShortName">reg7_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg7_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg8_out">
+      <obj_property name="ElementShortName">reg8_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg8_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg9_out">
+      <obj_property name="ElementShortName">reg9_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg9_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg10_out">
+      <obj_property name="ElementShortName">reg10_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg10_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg11_out">
+      <obj_property name="ElementShortName">reg11_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg11_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg12_out">
+      <obj_property name="ElementShortName">reg12_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg12_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg13_out">
+      <obj_property name="ElementShortName">reg13_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg13_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg14_out">
+      <obj_property name="ElementShortName">reg14_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg14_out[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_processor/uut/reg_bank/reg15_out">
+      <obj_property name="ElementShortName">reg15_out[31:0]</obj_property>
+      <obj_property name="ObjectShortName">reg15_out[31:0]</obj_property>
+   </wvobject>
+</wave_config>
