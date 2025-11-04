@@ -9,7 +9,7 @@ module next_addr(output [31:0] incrPC, output [31:0] nextPC, input [2:0] ctrlSig
     branch_check brch_chk(.out(brch_chk_out), .btype(btype), .in(rs1));
 
     wire [29:0] br_result = {30{brch_chk_out}};
-    wire [15:0] imm = {{14{jta[15]}}, jta[15:0]};
+    wire [29:0] imm = {{14{jta[15]}}, jta[15:0]};
     wire [29:0] and_out = imm & br_result;
 
     wire carry = 1'b1;

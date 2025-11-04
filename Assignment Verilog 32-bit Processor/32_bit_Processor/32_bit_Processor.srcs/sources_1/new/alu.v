@@ -30,19 +30,7 @@ localparam SGT          =   6'b101011;
 localparam HAM          =   6'b011000;
 localparam INC          =   6'b110000;
 localparam DEC          =   6'b110001;
-
-//ALUI Operations
-localparam ADDI         =   6'b001000;
-localparam SUBI         =   6'b001001;
-localparam XORI         =   6'b001110;
-localparam ORI          =   6'b001101;
-localparam ANDI         =   6'b001100;
-localparam NORI         =   6'b001011;
-localparam SLLI         =   6'b011010;
-localparam SRLI         =   6'b011011;
-localparam SRAI         =   6'b011100;
-localparam SLTI         =   6'b001010;
-localparam SGTI         =   6'b001011;
+localparam LUI          =   6'b001111;
 
 wire add_sub = (op == SUB);
 wire [31:0] sl_out, srl_out, sra_out;
@@ -51,14 +39,14 @@ wire cout;
 wire [31:0] sum;
 
 adder_32b adder(.a(a), .b(b), .add_sub(add_sub), .sum(sum), .cout(cout));
-sl_32b sl(.a(a), .b(b), .out(sl_out));
-srl_32b srl(.a(a), .b(b), .out(srl_out));
-sra_32b sra(.a(a), .b(b), .out(sra_out));
-inc_32b inc(.a(a), .out(inc_out));
-dec_32b dec(.a(a), .out(dec_out));
-slt_32b slt(.a(a), .b(b), .out(slt_out));
-sgt_32b sgt(.a(a), .b(b), .out(sgt_out));
-ham_32b ham(.a(a), .out(ham_out));
+sl_32b sl(.a(b), .b(a), .out(sl_out));
+srl_32b srl(.a(b), .b(a), .out(srl_out));
+sra_32b sra(.a(b), .b(a), .out(sra_out));
+inc_32b inc(.a(b), .out(inc_out));
+dec_32b dec(.a(b), .out(dec_out));
+slt_32b slt(.a(b), .b(a), .out(slt_out));
+sgt_32b sgt(.a(b), .b(a), .out(sgt_out));
+ham_32b ham(.a(b), .out(ham_out));
 
 integer i;
 localparam SIZE = 32;
@@ -84,7 +72,7 @@ always @(*) begin
             result = ~(a | b);
         end
         NOT: begin
-            result = ~(a);
+            result = ~(b);
         end
         SLL: begin
             result = sl_out;
@@ -109,6 +97,9 @@ always @(*) begin
         end
         HAM: begin
             result = ham_out;
+        end
+        LUI: begin
+            result = b << 16;
         end
         default: result = 0;
     endcase

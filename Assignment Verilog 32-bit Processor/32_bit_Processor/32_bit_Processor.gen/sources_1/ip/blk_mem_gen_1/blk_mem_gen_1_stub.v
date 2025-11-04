@@ -2,10 +2,10 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
-// Date        : Sun Oct 26 02:19:29 2025
+// Date        : Tue Nov  4 07:58:39 2025
 // Host        : pogchamp running 64-bit Arch Linux
-// Command     : write_verilog -force -mode synth_stub -rename_top blk_mem_gen_1 -prefix
-//               blk_mem_gen_1_ blk_mem_gen_1_stub.v
+// Command     : write_verilog -force -mode synth_stub {/home/Abo/Projects/Vivado/Assignment Verilog 32-bit
+//               Processor/32_bit_Processor/32_bit_Processor.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1_stub.v}
 // Design      : blk_mem_gen_1
 // Purpose     : Stub declaration of top-level module interface
 // Device      : xc7a100tcsg324-1

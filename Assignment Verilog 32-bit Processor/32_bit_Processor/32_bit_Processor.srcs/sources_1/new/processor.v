@@ -21,9 +21,10 @@ wire         ctrl_pc_wrt;
 wire [2:0]   ctrl_next_addr;
 wire         ctrl_reg_dst;
 wire         ctrl_reg_wrt;
+wire         ctrl_imm_alu;
 wire         ctrl_alu_src;
 wire [5:0]   ctrl_alu_func;
-wire         ctrl_c_move;
+wire         ctrl_cmove;
 wire         ctrl_read;
 wire [3:0]   ctrl_write;
 wire [1:0]   ctrl_reg_in_src;
@@ -40,7 +41,7 @@ wire [31:0] out_next_pc;
 
 //Instruction Decoded
 //-----------------------------
-wire [3:0] rs1 = out_instr[19:16], rs2 = out_instr[24:21], rd = out_instr[14:11];
+wire [3:0] rs2 = out_instr[24:21], rs1 = out_instr[19:16], rd = out_instr[14:11];
 wire [5:0] op = out_instr[31:26], fn = out_instr[5:0];
 wire [15:0] imm = out_instr[15:0];
 wire [25:0] jta = out_instr[25:0];
@@ -49,9 +50,21 @@ wire [25:0] jta = out_instr[25:0];
 //-----------------------------
 wire [3:0] mo_reg_dst;
 
+//ALU_SRC_A MUX 2x32
+//-----------------------------
+wire [31:0] mo_alu_src_a;
+
+//ALU_SRC_B MUX 2x32
+//-----------------------------
+wire [31:0] mo_alu_src_b;
+
 //ALU MUX 2x32
 //-----------------------------
 wire [31:0] mo_alu_src;
+
+//CMOVE MUX 2x32
+//-----------------------------
+wire [31:0] mo_cmove;
 
 //Data Cache MUX 4x32
 //-----------------------------
@@ -73,12 +86,12 @@ instruction_cache i_cache(.clk(clk), .rst(rst), .en(1'b1), .addr(out_pc), .dout(
 //                     output reg reg_write,
 //                     output reg [5:0] alu_func,
 //                     output reg alu_src,
-//                     output reg c_move,
+//                     output reg cmove,
 //                     output reg mem_read,
 //                     output reg [3:0] mem_write,
 //                     output reg pc_write,
 //                     output reg [1:0] reg_in_src);
-control_unit ctrl_unit(.op(op), .fn(fn), .state(current_state), .next_addr(ctrl_next_addr), .reg_dst(ctrl_reg_dst), .reg_write(ctrl_reg_wrt), .alu_func(ctrl_alu_func), .alu_src(ctrl_alu_src), .c_move(ctrl_c_move), .mem_read(ctrl_read), .mem_write(ctrl_write), .pc_write(ctrl_pc_wrt), .reg_in_src(ctrl_reg_in_src));
+control_unit ctrl_unit(.op(op), .fn(fn), .state(current_state), .next_addr(ctrl_next_addr), .reg_dst(ctrl_reg_dst), .reg_write(ctrl_reg_wrt), .imm_alu(ctrl_imm_alu), .alu_func(ctrl_alu_func), .alu_src(ctrl_alu_src), .cmove(ctrl_cmove), .mem_read(ctrl_read), .mem_write(ctrl_write), .pc_write(ctrl_pc_wrt), .reg_in_src(ctrl_reg_in_src));
 
 mux_2x4 reg_dst_mux(.out(mo_reg_dst), .switch(ctrl_reg_dst), .in0(rs1), .in1(rd));
 
@@ -92,14 +105,23 @@ wire [31:0] se_imm = {{16{imm[15]}}, imm};
 
 mux_2x32 alu_src_mux(.out(mo_alu_src), .switch(ctrl_alu_src), .in0(out_rs1), .in1(se_imm));
 
-alu alu(.op(ctrl_alu_func), .a(out_rs2), .b(mo_alu_src), .out(out_alu));
+mux_2x32 alu_a_in_src(.out(mo_alu_src_a), .switch(ctrl_imm_alu), .in0(out_rs2), .in1(mo_alu_src));
+
+mux_2x32 alu_b_in_src(.out(mo_alu_src_b), .switch(ctrl_imm_alu), .in0(mo_alu_src), .in1(out_rs2));
+
+alu alu(.op(ctrl_alu_func), .a(mo_alu_src_a), .b(mo_alu_src_b), .out(out_alu));
 
 wire [31:0] alu_out_aligned = {out_alu[31:2], 2'b00};
+
+wire out_cmove_and;
+and and_gate(out_cmove_and, ctrl_cmove, out_alu[0]);
+
+mux_2x32 cmove_mux(.out(mo_cmove), .switch(out_cmove_and), .in0(out_rs1), .in1(out_rs2));
 
 // For STORE: rs1 contains data, rs2 contains base address
 data_cache d_cache(.clk(clk), .rst(rst), .en(ctrl_read), .we(ctrl_write), .addr(alu_out_aligned), .din(out_rs1), .dout(out_data_cache));
 
-mux_4x32 reg_in_src_mux(.out(mo_reg_in_src), .switch(ctrl_reg_in_src), .in0(out_data_cache), .in1(out_alu), .in2(out_incr_pc), .in3(32'd0));
+mux_4x32 reg_in_src_mux(.out(mo_reg_in_src), .switch(ctrl_reg_in_src), .in0(out_data_cache), .in1(out_alu), .in2(out_incr_pc), .in3(mo_cmove));
 
 
 //==================================================================
@@ -131,6 +153,7 @@ always @(*) begin
 
         FETCH: begin
             next_state = DECODE;
+            $display("This should print\n");
         end
 
         DECODE: begin
